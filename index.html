@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workflowcracy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+        }
+
+        .animate-scroll {
+            animation: scroll 60s linear infinite;
+        }
+        @keyframes scroll {
+            from { transform: translateX(0); }
+            to { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header -->
+    <header class="p-6">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">Workflowcracy</a>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#about" class="hover:text-cyan-400 transition-colors">About</a></li>
+                <li><a href="#services" class="hover:text-cyan-400 transition-colors">Services</a></li>
+                <li><a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a></li>
+            </ul>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 bg-gray-800 rounded-lg p-4">
+            <ul class="flex flex-col space-y-4 text-center">
+                <li><a href="#about" class="block py-2 hover:bg-gray-700 rounded transition-colors">About</a></li>
+                <li><a href="#services" class="block py-2 hover:bg-gray-700 rounded transition-colors">Services</a></li>
+                <li><a href="#contact" class="block py-2 hover:bg-gray-700 rounded transition-colors">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="container mx-auto text-center py-20 px-6">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight text-white mb-4 animate-fade-in-down">
+                In the future, be the king with workflows
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-400 mb-8 animate-fade-in">
+                Streamline operations, cut costs, and achieve rapid growth with our custom AI systems.
+            </p>
+            <a href="#services" class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
+                Learn More
+            </a>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="container mx-auto py-20 px-6">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-white mb-12">Our Core Offerings</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-800 rounded-xl p-8 shadow-xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl">
+                    <div class="text-4xl text-cyan-400 mb-4 text-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L12 21m0 0l2.25-4M12 21V3m-9 9h18" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 text-center">Workflow Automation</h3>
+                    <p class="text-gray-400 text-center">
+                        Automate repetitive tasks and processes to boost efficiency and reduce human error.
+                    </p>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-gray-800 rounded-xl p-8 shadow-xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl">
+                    <div class="text-4xl text-cyan-400 mb-4 text-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.55 4.55-4.55 4.55M18 12H6M12 6V3m0 18v-3" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 text-center">AI Agents</h3>
+                    <p class="text-gray-400 text-center">
+                        Deploy intelligent agents that can perform complex, autonomous tasks.
+                    </p>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-gray-800 rounded-xl p-8 shadow-xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl">
+                    <div class="text-4xl text-cyan-400 mb-4 text-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 text-center">Voice Agents</h3>
+                    <p class="text-gray-400 text-center">
+                        Enhance customer service and support with advanced AI voice agents.
+                    </p>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-gray-800 rounded-xl p-8 shadow-xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl">
+                    <div class="text-4xl text-cyan-400 mb-4 text-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-4-4m0 0L7 7m4 4l4-4m-4 4l-4 4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 text-center">Social Media AI</h3>
+                    <p class="text-gray-400 text-center">
+                        Automate content creation and engagement on social platforms.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Carousel Section -->
+        <section class="container mx-auto py-20 px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-2">Tools Built for Speed</h2>
+                <p class="text-lg text-gray-400">Your growth deserves better tools</p>
+            </div>
+            <div class="overflow-hidden relative w-full">
+                <div class="flex animate-scroll w-[400%] gap-8">
+                    <!-- First set of logos -->
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Airtable" alt="Airtable Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Claude+AI" alt="Claude AI Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=HighLevel" alt="HighLevel Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Salesforce" alt="Salesforce Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=OpenAI" alt="OpenAI Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Gemini" alt="Gemini Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=n8n" alt="n8n Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=OpenAI+SDK" alt="OpenAI SDK Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Python" alt="Python Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Google+Workspace" alt="Google Workspace Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=App+Script" alt="App Script Logo" class="h-12">
+                        </div>
+                    </div>
+                    
+                    <!-- Second set of logos for seamless loop -->
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Airtable" alt="Airtable Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Claude+AI" alt="Claude AI Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=HighLevel" alt="HighLevel Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Salesforce" alt="Salesforce Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=OpenAI" alt="OpenAI Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Gemini" alt="Gemini Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=n8n" alt="n8n Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=OpenAI+SDK" alt="OpenAI SDK Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Python" alt="Python Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=Google+Workspace" alt="Google Workspace Logo" class="h-12">
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-1/12">
+                        <div class="bg-white rounded-xl p-6 shadow-xl flex items-center justify-center h-24">
+                            <img src="https://placehold.co/150x75/000000/FFFFFF/png?text=App+Script" alt="App Script Logo" class="h-12">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="contact" class="container mx-auto text-center py-20 px-6">
+            <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Ready to Transform Your Business?</h2>
+            <p class="text-lg text-gray-400 mb-8">
+                Get a custom AI system designed for your specific needs.
+            </p>
+            <a href="#" class="bg-white text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
+                Schedule a Consultation
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center text-gray-500 py-6">
+        <p>&copy; 2024 Automatez AI Clone. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
